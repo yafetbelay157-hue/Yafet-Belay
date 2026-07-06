@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Yafet Belay — Video Editor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="site">
+    <header class="header">
+      <div class="profile">
+        <img class="avatar" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=500&q=60" alt="Yafet Belay profile photo" />
+        <div class="title">
+          <h1>Yafet Belay</h1>
+          <p class="subtitle">17-year-old Video Editor from Ethiopia | Creating cinematic edits and engaging content.</p>
+        </div>
+      </div>
+    </header>
+
+    <section id="featured" class="section">
+      <h2 class="section-title">Featured Videos</h2>
+      <div class="video-list" id="videoList" tabindex="0">
+        <!-- Video cards are injected by JS -->
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="socials">
+        <a href="#" class="social" aria-label="TikTok" id="tiktok"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2v8.5A5.5 5.5 0 1 1 6.5 16H9a3 3 0 1 0 3-3V2z"/></svg></a>
+        <a href="#" class="social" aria-label="YouTube" id="youtube"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M10 15l5.19-3L10 9v6zM21 8s-.2-1.42-.82-2.05C19.3 5 18.2 5 17.8 4.95 14.7 4.5 12 4.5 12 4.5h-.01S9.3 4.5 6.2 4.95C5.8 5 4.7 5 3.82 5.95 3.2 6.58 3 8 3 8S2.8 9.5 2.8 11v2c0 1.5.2 3 0 3s.2 1.42.82 2.05C4.7 19 5.8 19 6.2 19c3.1.45 5.8.95 5.8.95s2.7-.5 5.8-.95c.4 0 1.5 0 2.18-1 .62-.63.82-2.05.82-2.05s.2-1.5.2-3v-2c0-1.5-.2-3-.2-3z"/></svg></a>
+        <a href="#" class="social" aria-label="Instagram" id="instagram"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6.5A4.5 4.5 0 1 0 16.5 13 4.5 4.5 0 0 0 12 8.5zM18.4 6.6a1.1 1.1 0 1 0 1.1 1.1 1.1 1.1 0 0 0-1.1-1.1z"/></svg></a>
+        <a href="#" class="social" aria-label="Telegram" id="telegram"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M22 2L2 11l5 2 2 6 3-4 5 4 5-16z"/></svg></a>
+        <a href="mailto:youremail@example.com" class="social" aria-label="Email" id="email"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></a>
+      </div>
+
+      <div class="contact">
+        <h3>Contact</h3>
+        <p>Available for freelance and collaboration. Email: <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+      </div>
+    </footer>
+
+    <!-- Modal for playing videos -->
+    <div class="modal" id="videoModal" aria-hidden="true">
+      <div class="modal-backdrop" id="modalBackdrop"></div>
+      <div class="modal-content" role="dialog" aria-modal="true" aria-label="Video player">
+        <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+        <div class="video-frame" id="videoFrame"></div>
+      </div>
+    </div>
+
+  </main>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
